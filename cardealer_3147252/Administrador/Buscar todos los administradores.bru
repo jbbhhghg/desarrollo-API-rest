@@ -1,0 +1,15 @@
+meta {
+  name: Buscar todos los administradores
+  type: http
+  seq: 4
+}
+
+get {
+  url: http://localhost:3010/Administrador
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}
